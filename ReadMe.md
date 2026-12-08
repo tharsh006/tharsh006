@@ -13,9 +13,9 @@ Vellore, Tamil Nadu, India
 * **Backend Development:** Java, Object-Oriented Design, Modular System Architecture
 
 #### Projects
-* **[devsecops-cicd-pipeline](https://github.com)** — Automated build, security scanning, and deployment pipeline workflows written in Shell.
-* **[Modular-E-Commerce-Order-Processing-Engine](https://github.com)** — Decoupled Java backend engine built for handling e-commerce order processing workflows.
-* **[InfraStructureManagement](https://github.com)** *(Archived)* — Java-based system for modeling, tracking, and managing infrastructure resources.
+* **[devsecops-cicd-pipeline]([https://github.com](https://github.com/tharsh006/devsecops-cicd-pipeline))** — Automated build, security scanning, and deployment pipeline workflows written in Shell.
+* **[Modular-E-Commerce-Order-Processing-Engine]([https://github.com](https://github.com/tharsh006/Modular-E-Commerce-Order-Processing-Engine))** — Decoupled Java backend engine built for handling e-commerce order processing workflows.
+* **[InfraStructureManagement]([https://github.com](https://github.com/tharsh006/InfraStructureManagement))** *(Archived)* — Java-based system for modeling, tracking, and managing infrastructure resources.
 
 ### Contact
 * **Email:** vijaytarrsan2006@gmail.com
